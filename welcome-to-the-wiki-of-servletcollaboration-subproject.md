@@ -31,3 +31,7 @@
 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
 	at java.lang.Thread.run(Thread.java:748)```
+## 3、理解sendRedirect方法
+HttpServletResponse接口提供了sendRedirect方法:
+```public void sendRedirect(String URL) throws IOException```
+该方法可以用来把response重定向到另一个resource，可以是servlet、jsp或html，参数支持相对路径和绝对路径。
