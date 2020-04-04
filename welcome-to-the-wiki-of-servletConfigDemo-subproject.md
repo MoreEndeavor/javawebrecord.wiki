@@ -1,0 +1,2 @@
+## 产及其作用
+web容器为每个servlet创建一个servletconfig对象，用来从web.xml文件中获取为每个servlet配置的信息。
