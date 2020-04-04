@@ -1,0 +1,2 @@
+## 作用
+可以设置request、session和application三个作用域内的attribute
