@@ -1,2 +1,2 @@
 ## 作用
-获取application作用域的参数和值
+获取application作用域的参数和值。ServletContext作用域即application作用域。
