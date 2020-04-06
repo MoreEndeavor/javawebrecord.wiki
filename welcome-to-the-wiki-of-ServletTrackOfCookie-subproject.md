@@ -1,0 +1,2 @@
+## 概述
+在servlet中生成cookie，将username保存至cookie，再将cookie添加到response中，当发起请求时cookie将被保存在浏览器中，再次请求时cookie被发至服务器中，服务器据此判断该用户是否已经登录。
