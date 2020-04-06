@@ -1,2 +1,4 @@
 ## 概述
 在servlet中生成cookie，将username保存至cookie，再将cookie添加到response中，当发起请求时cookie将被保存在浏览器中，再次请求时cookie被发至服务器中，服务器据此判断该用户是否已经登录。
+## 疑问
+有一个奇怪的问题，往response中添加cookie后，即使不是第一次请求，给程序打断点在doGet方法中参数req的cookie始终为空，但是当调用reg.getCookies()方法后req中却有出现了cookie，不太理解。
